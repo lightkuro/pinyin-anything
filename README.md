@@ -188,7 +188,7 @@ needs no network. Screenshots are written to `test/e2e/output/`.
   mostly use the same characters.
 
 ## License and Credits
-Developed with Opus 5.5/5.6
+Developed with Opus 5.5/5.6 - 
 GPL-3.0 — see [LICENSE](LICENSE). Bundled libraries: pinyin-pro (MIT), es-hangul (MIT), WanaKana
 (MIT), to-jyutping (BSD-2-Clause), kuromoji (Apache-2.0). The dictionaries in `dictionaries/`
 come from CC-CEDICT, JMdict, Wiktionary and KENGDIC and keep their own licences; see
